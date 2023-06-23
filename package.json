@@ -1,6 +1,6 @@
 {
   "name": "@openpgp/asmcrypto.js",
-  "version": "2.3.3-0",
+  "version": "3.0.0",
   "description": "Asm.js implementation of WebCrypto API",
   "homepage": "https://github.com/openpgpjs/asmcrypto.js",
   "type": "module",
@@ -10,7 +10,9 @@
       "import": "./dist/aes/*"
     }
   },
-  "files": ["dist/"],
+  "files": [
+    "dist/"
+  ],
   "license": "MIT",
   "author": {
     "name": "Ádám Lippai",
